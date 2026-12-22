@@ -1,34 +1,78 @@
-# IoT-Enabled Smart Agriculture Monitoring System
+# 🌱 IoT-Enabled Smart Agriculture Monitoring System
 
-## Project Overview
-A Python-based software simulation of an IoT-enabled smart agriculture monitoring system developed using Streamlit.
+## 📌 Project Overview
 
-## Features
-- Simulated soil moisture monitoring
-- Temperature and humidity monitoring
-- Light intensity monitoring
-- Automatic irrigation based on soil moisture threshold
-- Manual water pump control
-- Interactive sensor analytics using Plotly
-- CSV data export
+The IoT-Enabled Smart Agriculture Monitoring System is a Python-based software simulation designed to demonstrate how IoT technology can support smart farming through sensor monitoring and automated irrigation decisions.
 
-## Technologies Used
+The application provides an interactive dashboard to monitor simulated agricultural conditions and manage irrigation efficiently.
+
+## 🚀 Key Features
+
+- 🌡️ Temperature Monitoring
+- 💧 Soil Moisture Monitoring
+- 💦 Humidity Monitoring
+- ☀️ Light Intensity Monitoring
+- 🤖 Automatic Irrigation Control
+- 🎛️ Manual Water Pump Control
+- 📊 Interactive Data Visualization
+- 📥 CSV Data Export
+- 📈 Sensor History and Analytics
+
+## 🛠️ Technologies Used
+
 - Python
 - Streamlit
 - NumPy
 - Pandas
 - Plotly
 
-## How to Run
+## 📂 Project Structure
 
-1. Clone the repository.
-2. Install dependencies:
+```text
+Smart_Agriculture/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-   `pip install -r requirements.txt`
+## ⚙️ Installation and Setup
 
-3. Run the application:
+### 1. Clone the Repository
 
-   `streamlit run app.py`
+```bash
+git clone https://github.com/Pranali-mcerc/IoT-Smart-Agriculture-Monitoring-System.git
+```
 
-## Note
-This project is a software-based simulation. It does not use physical IoT sensors or hardware.
+### 2. Navigate to Project Folder
+
+```bash
+cd IoT-Smart-Agriculture-Monitoring-System
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+## 📊 Dashboard
+
+The Streamlit dashboard displays simulated sensor readings, irrigation status, interactive charts, and agricultural monitoring insights.
+
+## 📝 Important Note
+
+This is a software-based IoT simulation project. Sensor readings are simulated using Python. No physical IoT sensors, ESP32, or hardware devices are connected.
+
+## 👩‍💻 Developer
+
+**Pranali Haribhau Golesar**
+
+GitHub: [Pranali-mcerc](https://github.com/Pranali-mcerc)
